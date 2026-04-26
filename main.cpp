@@ -1,34 +1,29 @@
-#include "cTamGiac.h"
+#include "cDaGiac.h"
 #include <iostream>
-using namespace std;
-
 int main() {
-    cTamGiac tg;
+    cDaGiac dg;
 
-    tg.Nhap();
+    dg.Nhap();
+    dg.Xuat();
 
-    if (!tg.KiemTra()) {
-        cout << "Khong phai tam giac hop le!\n";
-        return 0;
-    }
+    cout << "Chu vi: " << dg.ChuVi() << endl;
+    cout << "Dien tich: " << dg.DienTich() << endl;
 
-    tg.Xuat();
-    cout << "Chu vi: " << tg.ChuVi() << endl;
-    cout << "Dien tich: " << tg.DienTich() << endl;
+    cout << "\nTinh tien (1,1):\n";
+    dg.TinhTien(1,1);
+    dg.Xuat();
 
-    tg.LoaiTamGiac();
+    cout << "\nQuay 90 do:\n";
+    dg.Quay(90);
+    dg.Xuat();
 
-    tg.TinhTien(1, 2);
-    cout << "Sau tinh tien:\n";
-    tg.Xuat();
+    cout << "\nPhong to 2 lan:\n";
+    dg.PhongTo(2);
+    dg.Xuat();
 
-    tg.Quay(90);
-    cout << "Sau quay 90 do:\n";
-    tg.Xuat();
-
-    tg.PhongTo(2);
-    cout << "Sau phong to x2:\n";
-    tg.Xuat();
+    cout << "\nThu nho 2 lan:\n";
+    dg.ThuNho(2);
+    dg.Xuat();
 
     return 0;
 }
